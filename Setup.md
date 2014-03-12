@@ -94,3 +94,34 @@ This is the WORLD (as in world folder in Bukkit) that will be auto-set up for a 
 * Some other minor stuff
 
 If you want to change the default world, you will have to use another Multiworld plugin (I recommend Multiverse) to create/manage the world, as SG does not provide a lobby world. 
+
+```
+# Welcome message
+welcome-message:
+    - &cSome
+    - &2Messages
+    - &4Here
+```
+These messages are displayed upon the player entering the SG hub world.  If the hub world is the default world, they will display on player login.
+
+# Please enter acceptable item names, which can be found in http://jd.bukkit.org/rb/apidocs/org/bukkit/Material.html
+breaks-allowed:
+  - 'SOME'
+  - 'BREAKABLE'
+  - 'BLOCKS'
+  - 'HERE'
+  - 'USING'
+  - 'REAL'
+  - 'BLOCK/ITEM'
+  - 'NAMES'
+```
+This is the list of blocks that can be broken in a SG map.  The block will rollback at the end of a game, but they will **not** rollback if the server is shutdown in a game, so it is recommended that you /end all arenas before shutting down your server.  It is _crucial _ that you use 'real item names' which means the case sensitive names copied exactly as they appear from [this list](http://jd.bukkit.org/rb/apidocs/org/bukkit/Material.html).
+
+That's the end of the config file (you made it)!
+
+You can now [links coming]:
+ - Set up arenas
+ - Sup up maps
+ - Configure kits
+ - Configure chests
+ - Set up your lobby
