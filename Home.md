@@ -1,1 +1,1 @@
-Test
+![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/SurvivalGames.png)
