@@ -87,7 +87,7 @@ hub-world: world
 This is the WORLD (as in world folder in Bukkit) that will be auto-set up for a SG lobby.  If you want to have an only-SG-server, you can leave this selected as 'world' (unless you have changed your default world's name).  There are many reasons why you might want to change this.  If your server is not SG-only, you will not want the lobby world interfering with your main lobby.  The lobby world:
 * Adds double jump
 * Adds potion effects
-* Uses both the **Sidebar **and **Tablist **scoreboard slots
+* Uses both the Sidebar and Tablist scoreboard slots
 * Prevents default block breaking
 * Displays a boss bar
 * Displays the SG welcome message upon entering
