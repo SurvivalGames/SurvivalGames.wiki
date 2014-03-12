@@ -1,4 +1,4 @@
-OK good!  You downloaded plugin, and you are actually taking the time to read this.  You wouldn't believe the number of people who download plugins, pop the in the plugins folder, and _expect the to magically work._  :/
+OK good!  You downloaded plugin, and you are actually taking the time to read this.  You wouldn't believe the number of people who download plugins, pop the in the plugins folder, and _expect it to magically work._  :/
 
 Once you have put the plugin in your plugins folder, just stop the server there.  Do nothing else.  Simply issue the /stop command.
 
@@ -65,3 +65,32 @@ allow-double-jump-IG: false
 This will allow players to double jump whilst in a SG game.  Not recommended for traditional SG style servers, but I thought I'd throw this here anyway.
 
 _Note: This will also disable any and all fall damage in an SG game as well._
+
+```
+# Allow Double-Jump in lobby
+allow-double-jump: true
+```
+Allows players to double jump ONLY IN THE SG LOBBY WORLD (We'll get to that later), trust me, players like to double jump.  It's fun.
+
+```
+# Default points for new players
+default-points: 100
+```
+This is the number of points a player starts off with when they join the server.  It is recommended to give the players a fair number of free points so they have a bit of a starter boots.
+
+```
+# World to display the scoreboard and prevent block breaking
+hub-world: world
+```
+**THIS IS VERY IMPORTANT!!**
+
+This is the WORLD (as in world folder in Bukkit) that will be auto-set up for a SG lobby.  If you want to have an only-SG-server, you can leave this selected as 'world' (unless you have changed your default world's name).  There are many reasons why you might want to change this.  If your server is not SG-only, you will not want the lobby world interfering with your main lobby.  The lobby world:
+* Adds double jump
+* Adds potion effects
+* Uses both the **Sidebar **and **Tablist **scoreboard slots
+* Prevents default block breaking
+* Displays a boss bar
+* Displays the SG welcome message upon entering
+* Some other minor stuff
+
+If you want to change the default world, you will have to use another Multiworld plugin (I recommend Multiverse) to create/manage the world, as SG does not provide a lobby world. 
