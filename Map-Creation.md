@@ -1,0 +1,1 @@
+A map is simply the place where an anrna happens.  After your players have finished voting on what map they want to play on, the arena itself will link up to the map, and teleport all players to the map's various spawn points.
