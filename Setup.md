@@ -3,8 +3,8 @@ OK good!  You downloaded plugin, and you are actually taking the time to read th
 Once you have put the plugin in your plugins folder, just stop the server there.  Do nothing else.  Simply issue the /stop command.
 
 The first thing we will do is take a look at the config file.  As of the last time I have updated this page, this is what it looks like:
-
-`# Survival Games Config File
+```
+# Survival Games Config File
 # This is a community project, join in http://dev.bukkit.org/bukkit-plugins/the-survival-games/.
 
 # Bungeecord Mode  DO NOT USE THIS RIGHT NOW, I HAVE NOT EVEN RELEASED THE PROXY YET
@@ -45,4 +45,5 @@ breaks-allowed:
   - 'WHEAT'
   - 'WEB'
   - 'CARROT'
-  - 'POTATO'`
+  - 'POTATO'
+```
