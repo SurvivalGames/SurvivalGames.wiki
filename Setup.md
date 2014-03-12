@@ -104,6 +104,7 @@ welcome-message:
 ```
 These messages are displayed upon the player entering the SG hub world.  If the hub world is the default world, they will display on player login.
 
+```
 # Please enter acceptable item names, which can be found in http://jd.bukkit.org/rb/apidocs/org/bukkit/Material.html
 breaks-allowed:
   - 'SOME'
