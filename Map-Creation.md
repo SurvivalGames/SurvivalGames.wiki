@@ -1,1 +1,9 @@
-A map is simply the place where an anrna happens.  After your players have finished voting on what map they want to play on, the arena itself will link up to the map, and teleport all players to the map's various spawn points.
+A map is simply the place where an anrna happens.  After your players have finished voting on what map they want to play on, the arena itself will link up to the map, and teleport all players to the map's various spawn points.  After the game is over, the arena and map will unlink, the map will rollback to its original state, and it can link to another arena again.
+
+Because we want players to vote on what arena they want to play, and since they can only choose from five randomly chosen available arenas, it is good to have this many maps:
+```
+(number of arenas) + 5
+```
+so all the players will always have 5 available maps to choose from (assuming that no two lobbies are starting at the exact same time).  It should also be noted that each map currently being voted on, cannot be being voted on in the same lobby, because given the fact that both lobbies chose the same map, both sets of players would be teleported into the same map.
+
+_Extra info time: _ A map is represented by a physical world folder in your server, as well as a config file in the plugin data folder (we'll get to that later).  It is 100% required that the map have a limited border in some way, or the players will be able to escape to an infinitely large world.  It should also be noted that **SG provides the multiworld**. Do **not** import the world with multiverse of some other external multiworld plugin, because things will spaz.  SG 100% covers the map multiworld, you just need to remember that and you should be fine.
