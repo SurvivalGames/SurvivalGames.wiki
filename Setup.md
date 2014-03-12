@@ -47,3 +47,21 @@ breaks-allowed:
   - 'CARROT'
   - 'POTATO'
 ```
+
+I'm going to go over this option by option.
+
+```
+# Bungeecord Mode  DO NOT USE THIS RIGHT NOW, I HAVE NOT EVEN RELEASED THE PROXY YET
+bungeecord-mode: false
+```
+The first option, Bungeecord Mode, is currently not ready.  I am working on a Bungeecord Plugin that will link points, kills, arenas, and other useful stuff across a Bungeecore server network.
+
+The next few options have to do with the Bungeecord Mode; thus, I will not be covering them yet.
+
+```
+# Allow Double-Jump in game
+allow-double-jump-IG: false
+```
+This will allow players to double jump whilst in a SG game.  Not recommended for traditional SG style servers, but I thought I'd throw this here anyway.
+
+_Note: This will also disable any and all fall damage in an SG game as well._
