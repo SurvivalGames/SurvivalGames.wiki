@@ -7,3 +7,6 @@ Because we want players to vote on what arena they want to play, and since they 
 so all the players will always have 5 available maps to choose from (assuming that no two lobbies are starting at the exact same time).  It should also be noted that each map currently being voted on, cannot be being voted on in the same lobby, because given the fact that both lobbies chose the same map, both sets of players would be teleported into the same map.
 
 *Extra info time:* A map is represented by a physical world folder in your server, as well as a config file in the plugin data folder (we'll get to that later).  It is 100% required that the map have a limited border in some way, or the players will be able to escape to an infinitely large world.  It should also be noted that **SG provides the multiworld**. Do **not** import the world with multiverse of some other external multiworld plugin, because things will spaz.  SG 100% covers the map multiworld, you just need to remember that and you should be fine.
+
+So let's get on with the tutorial!
+
