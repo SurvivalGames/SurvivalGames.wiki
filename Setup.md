@@ -1,6 +1,6 @@
 OK good!  You downloaded plugin, and you are actually taking the time to read this.  You wouldn't believe the number of people who download plugins, pop the in the plugins folder, and _expect it to magically work._  :/
 
-Once you have put the plugin in your plugins folder, just stop the server there.  Do nothing else.  Simply issue the /stop command.
+Once you have put the plugin in your plugins folder, start the server, and just stop the server there.  Do nothing else.  Simply issue the /stop command.
 
 The first thing we will do is take a look at the config file.  As of the last time I have updated this page, this is what it looks like:
 ```
