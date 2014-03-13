@@ -7,4 +7,4 @@ Getting started guide:
 * [Basic setup](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Setup)
 * [Creating your first map](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-Creation)
 
-_Pro tip: If you ever get stuck in a word you don't want to be in, use /tpx <world name> to teleport to that world's spawn point._
+_Pro tip: If you ever get stuck in a word you don't want to be in, use /tpx [world name] to teleport to that world's spawn point._
