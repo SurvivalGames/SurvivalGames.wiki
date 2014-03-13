@@ -121,8 +121,8 @@ This is the list of blocks that can be broken in a SG map.  The block will rollb
 That's the end of the config file (you made it)!
 
 You can now [links coming]:
- - Set up arenas
- - Sup up maps
+ - [Set up arenas](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Arena-Creation)
+ - [Set up maps](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-Creation)
  - Configure kits
  - Configure chests
  - Set up your lobby
