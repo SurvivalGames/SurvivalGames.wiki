@@ -31,3 +31,8 @@ Our example command:
 
 Left click each block you want a player to spawn on, any number of spawns should work, but you will want just as many or more spawns as your highest arena max player count (see arena setup).
 ![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/setup/maps/Step3.png)
+
+4) After you stop the server, you will see your anren config has been created in the maps folder.  You can edit any map info from here now.
+![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/setup/maps/Step4.png)
+
+The tutorials for the two other types of map creation (importing pre configured maps, and downloading maps in game) will b added soon, when implemented.
