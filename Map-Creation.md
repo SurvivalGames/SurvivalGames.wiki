@@ -10,3 +10,19 @@ so all the players will always have 5 available maps to choose from (assuming th
 
 So let's get on with the tutorial!
 
+Tutorial One - Custom maps:
+
+1) Drop the world folder in your Bukkit world directory.
+![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/setup/maps/Step1.png)
+
+2) Type the ingame command to set up the map.
+```
+/sg create <import type> <world name>
+```
+Since we're using a custom (not preconfigured map), we use the custom modifier after create.
+
+Our example command:
+```
+/sg create custom MoonlightLake
+```
+
