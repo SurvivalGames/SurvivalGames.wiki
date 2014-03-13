@@ -9,3 +9,5 @@ Getting started guide:
 * [Creating your first arena](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Arena-Creation)
 
 _Pro tip: If you ever get stuck in a word you don't want to be in, use /tpx [world name] to teleport to that world's spawn point._
+
+More content coming very soon [don't worry]
