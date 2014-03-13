@@ -3,4 +3,6 @@ Welcome to the **CMSG** Wiki!
 
 Here you will find basic and advanced information from setting up the plugin to how it works.
 
-*Adding things here*
+Getting started guide:
+* [Basic setup](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Setup)
+* [Creating your first map](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-Creation)
