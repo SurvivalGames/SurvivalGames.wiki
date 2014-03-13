@@ -1,0 +1,1 @@
+Arenas are the containers for players as they fight on the maps, but they are just as important too!  Arenas control the players, spectators, lobbies, map links, resetting maps, rollbacks, and other behind the scenes stuff.
