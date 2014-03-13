@@ -1,1 +1,5 @@
 Arenas are the containers for players as they fight on the maps, but they are just as important too!  Arenas control the players, spectators, lobbies, map links, resetting maps, rollbacks, and other behind the scenes stuff.
+
+When a player joins an arena, they are teleported to a lobby in the hub world, where they will wait until enough players have joined (past the min players, and below the max players, but we'll get to that later), voting will begin, and a two minute countdown will start.  If you have the maps configured correctly, the arena should have 5 maps to choose from.  Once the countdown is up, a map will be selected and linked to the arena, the players will be frozen on their spawn points for 10 seconds, and the game will start.  Simple! Huh?
+
+OK, now for the setup tutorial (my favorite part <3):
