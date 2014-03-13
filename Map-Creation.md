@@ -28,3 +28,6 @@ Our example command:
 ![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/setup/maps/Step2.png)
 
 3) If the world was imported successfully, you should get teleported to it, and a blaze rod put into your inventory.
+
+Left click each block you want a player to spawn on, any number of spawns should work, but you will want just as many or more spawns as your highest arena max player count (see arena setup).
+![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/setup/maps/Step3.png)
