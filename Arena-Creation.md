@@ -4,7 +4,11 @@ When a player joins an arena, they are teleported to a lobby in the hub world, w
 
 OK, now for the setup tutorial (my favorite part <3):
 
-1) First we will stand in our hub world, and issue the command:
+1) First we will need to build a lobby in our hub world (away from the main SG lobby) for our arena.  After you have an arena lobby, stand in it and issue the command:
 ```
-/sg createarena
+/sg createlobby
 ```
+As you can see, main spawn (left) example lobby (right):
+![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/setup/arenas/Step1.png)
+Us issuing the 'createlobby' command inside of out newly world-edited lobby.
+![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/setup/arenas/Step2.png)
