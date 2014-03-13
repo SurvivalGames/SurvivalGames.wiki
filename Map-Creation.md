@@ -25,4 +25,6 @@ Our example command:
 ```
 /sg create custom MoonlightLake
 ```
+![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/setup/maps/Step2.png)
 
+3) If the world was imported successfully, you should get teleported to it, and a blaze rod put into your inventory.
