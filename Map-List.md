@@ -11,4 +11,5 @@ The current list of maps we currently have is (case sensitive names):
 * SurvivalGames4
 * SurvivalGames5
 * SurvivalGames6
+* SurvivalGames7
 * moonbase_9
