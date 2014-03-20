@@ -3,7 +3,8 @@ Welcome to the **CMSG** Wiki!
 
 Here you will find all sorts of info on the COmmunity Minecraft Survival Games (**CMSG**).
 
-Description:
+**Description:**
+
 The Community Survival Games is a community effort to bring a survival games plugin from the community to the community.
 
 **Development Builds:**
