@@ -12,6 +12,9 @@ You can download the very latest commit by commit build of CMSG [here](https://g
 * [Creating your first map](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-Creation)
 * [Creating your first arena](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Arena-Creation)
 
+**Advanced functions and configuration:**
+* [One command map download and install](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-Download-Tutorial)
+
 _Pro tip: If you ever get stuck in a word you don't want to be in, use /tpx [world name] to teleport to that world's spawn point._
 
 More content coming very soon [don't worry]
