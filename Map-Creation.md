@@ -1,5 +1,7 @@
 A map is simply the place where an anrna happens.  After your players have finished voting on what map they want to play on, the arena itself will link up to the map, and teleport all players to the map's various spawn points.  After the game is over, the arena and map will unlink, the map will rollback to its original state, and it can link to another arena again.
 
+If you are looking to download and install one of the maps in our database with one command, look [here](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-Download-Tutorial).
+
 Because we want players to vote on what arena they want to play, and since they can only choose from five randomly chosen available arenas, it is good to have this many maps:
 ```
 (number of arenas) + 5
