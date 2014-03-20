@@ -11,7 +11,7 @@ The Community Survival Games is a community effort to bring a survival games plu
 * One map per world.
 * In game arena downloading and installing with one command.
 * Multiple arenas.
-* Full kit system with a 
+* Full kit system with unique custom coded abilities, and full item, icon, name, and lore customization 
 * Hub world (all arena lobby, plus main SG lobby).
 * Spectators.
 * Force start/stop.
