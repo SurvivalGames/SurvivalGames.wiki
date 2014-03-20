@@ -39,6 +39,7 @@ Left click each block you want a player to spawn on, any number of spawns should
 /sg finish
 ```
 command to let SG know we're done setting the spawns.
+
 5) After you stop the server, you will see your anren config has been created in the maps folder.  You can edit any map info from here now.
 ![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/setup/maps/Step4.png)
 
