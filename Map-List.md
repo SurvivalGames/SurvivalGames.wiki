@@ -1,4 +1,4 @@
-We will be keeping an up-to-date list of all the maps we currently have on our fileserver.  All of these maps are pre configured for CMSG, and can be downloaded in game.  See our tutorial for downloading maps.
+We will be keeping an up-to-date list of all the maps we currently have on our fileserver.  All of these maps are pre configured for CMSG, and can be downloaded in game.  See our tutorial for downloading maps [here](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-Download-Tutorial).
 
 The current list of maps we currently have is (case sensitive names):
 * BreezeIsland
