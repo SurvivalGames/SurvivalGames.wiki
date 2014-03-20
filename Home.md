@@ -1,7 +1,10 @@
 ![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/SurvivalGames.png)
 Welcome to the **CMSG** Wiki!
 
-Here you will find basic and advanced information from setting up the plugin to how it works.
+Here you will find all sorts of info on the COmmunity Minecraft Survival Games (**CMSG**).
+
+Description:
+The Community Survival Games is a community effort to bring a survival games plugin from the community to the community.
 
 **Development Builds:**
 
