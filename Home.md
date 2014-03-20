@@ -7,7 +7,7 @@ Here you will find all sorts of info on the COmmunity Minecraft Survival Games (
 
 The Community Survival Games is a community effort to bring a survival games plugin from the community to the community.
 
-**Basic Features List**
+**Basic Features List:**
 * One map per world.
 * In game arena downloading and installing with one command.
 * Multiple arenas.
