@@ -4,8 +4,10 @@ The current list of maps we currently have is (case sensitive names):
 * BreezeIsland
 * DryboneValley
 * FuturisticCity
+* HolidayResort
 * MoonlightLake
 * MoonlightLake2
+* NightmarePark
 * SurvivalGames1
 * SurvivalGames2
 * SurvivalGames4
