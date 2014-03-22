@@ -40,7 +40,18 @@ Left click each block you want a player to spawn on, any number of spawns should
 ```
 command to let SG know we're done setting the spawns.
 
-5) After you stop the server, you will see your anren config has been created in the maps folder.  You can edit any map info from here now.
+5) After you stop the server, you will see your arena config has been created in the maps folder.  You can edit any map info from here now.
 ![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/setup/maps/Step4.png)
 
-The tutorials for the two other types of map creation (importing pre configured maps, and downloading maps in game) will be added soon, when implemented.
+Tutorial Two- Downloading maps in-game
+
+1) Issue our create command.
+
+```
+/sg create download <World name>
+```
+2) A list of  valid maps can be found at https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-Download-Tutorial/
+
+3) Issue /stop and reload the server. The arena config should have loaded in its folder.
+
+The tutorial for the other type of map creation (importing pre configured maps) will be added soon, when implemented.
