@@ -54,6 +54,7 @@ You can download the very latest commit by commit build of CMSG [here](https://g
 
 **Information**
 * [Permissions](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Permissions)
+* [Commands](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Commands)
 
 **User Guide**
 * [Joining Arenas](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Joining)
