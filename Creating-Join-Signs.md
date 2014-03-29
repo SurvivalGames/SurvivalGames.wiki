@@ -1,4 +1,4 @@
-Join signs are really awesome.  They show live information about the area, and allow you to join the lobby by clicking them, or spectate the game if it has begun.  THere can only be one sign per arena as of now, this will probably change in the future.
+Join signs are really awesome.  They show live information about the area, and allow you to join the lobby by clicking them, or spectate the game if it has begun.  There can only be one sign per arena as of now, this will probably change in the future.
 
 First create a sign like this:
 
