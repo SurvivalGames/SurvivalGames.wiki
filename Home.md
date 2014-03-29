@@ -62,6 +62,7 @@ You can download the very latest commit by commit build of CMSG [here](https://g
 * [Basic setup](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Setup)
 * [Creating your first map](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-Creation)
 * [Creating your first arena](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Arena-Creation)
+* [Add custom chest loot](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Chest-Config)
 
 **Advanced functions and configuration:**
 * [One command map download and install](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-Download-Tutorial)
