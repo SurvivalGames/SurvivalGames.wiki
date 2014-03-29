@@ -6,6 +6,8 @@
 
 `/sg vote <map number> (vote for map in lobby phase only)`
 
+`/sg help <page number> (displays help for that page)`
+
 `/bounty <player> <points> (opens the bounty menu)`
 
 `/sponsor (opens the player sponsor menu)`
@@ -29,3 +31,5 @@
 `/sg setkisselectionlocation (creates an endercrystal that users can click to select a kit)`
 
 `/sg removekitselectionlocation (removes all endercrystals in a 20 block radius)`
+
+`/tpx <world folder name> (teleports you to a SG imported world to allow you to edit it)`
