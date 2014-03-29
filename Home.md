@@ -65,6 +65,7 @@ You can download the very latest commit by commit build of CMSG [here](https://g
 
 **Advanced functions and configuration:**
 * [One command map download and install](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-Download-Tutorial)
+* [Creating Join Signs](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Creating-Join-Signs)
 
 _Pro tip: If you ever get stuck in a word you don't want to be in, use /tpx [world name] to teleport to that world's spawn point._
 
