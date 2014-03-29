@@ -52,6 +52,9 @@ The Community Survival Games is a community effort to bring a survival games plu
 
 You can download the very latest commit by commit build of CMSG [here](https://github.com/SurvivalGamesDevTeam/Builds/tree/master/com/communitysurvivalgames/thesurvivalgames/TheSurvivalGames/1.0.0).
 
+**User Guide**
+* [Joining Arenas](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Joining)
+
 **Getting started guide:**
 * [Basic setup](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Setup)
 * [Creating your first map](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-Creation)
