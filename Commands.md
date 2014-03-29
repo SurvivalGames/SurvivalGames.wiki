@@ -12,6 +12,22 @@
 
 `/sponsor (opens the player sponsor menu)`
 
+`/party invite (Invites a player to your party)`
+
+`/party join (Joins the party you were invited to)`
+
+`/party leave (Leaves your current party)`
+
+`/party decline (Declines your current party invite)`
+
+`/party list (Displays your current party members)`
+
+`/party kick (Removes a player from your party)`
+
+`/party promote (Promotes another player to party leader)`
+
+`/party chat (Toggles whether or not to speak in party chat only)`
+
 **Admin Commands**
 
 `/sg create <import type> <name> (creates map)`
