@@ -124,5 +124,5 @@ You can now [links coming]:
  - [Set up arenas](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Arena-Creation)
  - [Set up maps](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-Creation)
  - Configure kits
- - Configure chests
+ - [Configure Chests](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Chest-Config)
  - Set up your lobby
