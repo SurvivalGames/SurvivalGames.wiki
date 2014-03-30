@@ -1,7 +1,7 @@
 ![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/SurvivalGames.png)
 Welcome to the **CMSG** Wiki!
 
-Here you will find all sorts of info on the COmmunity Minecraft Survival Games (**CMSG**).
+Here you will find all sorts of info on the Community Minecraft Survival Games (**CMSG**).
 
 **Description:**
 
