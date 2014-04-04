@@ -1,4 +1,4 @@
-# Servers # 
+# Servers
 ```
 MattCraft: mc.matt-craft.co
 ```
