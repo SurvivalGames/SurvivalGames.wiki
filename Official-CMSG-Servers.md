@@ -1,6 +1,6 @@
 # Servers
 
-The Faptus Network: play.faptuscraft.net
+The Faptus Network: play.faptuscraft.net - log on, then type /server sg! :)
 
 MattCraft: mc.matt-craft.co
 
