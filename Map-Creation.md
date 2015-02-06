@@ -1,6 +1,6 @@
 A map is simply the place where an anrna happens.  After your players have finished voting on what map they want to play on, the arena itself will link up to the map, and teleport all players to the map's various spawn points.  After the game is over, the arena and map will unlink, the map will rollback to its original state, and it can link to another arena again.
 
-If you are looking to download and install one of the maps in our database with one command, look [here](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-Download-Tutorial).
+If you are looking to download and install one of the maps in our database with one command, look [here](http://github.com/ParadiseMC/ParadiseSGBuildsAndDocs/wiki/Map-Download-Tutorial).
 
 Because we want players to vote on what arena they want to play, and since they can only choose from five randomly chosen available arenas, it is good to have this many maps:
 ```
@@ -15,7 +15,7 @@ So let's get on with the tutorial!
 Tutorial One - Custom maps:
 
 1) Drop the world folder in your Bukkit world directory.
-![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/setup/maps/Step1.png)
+![](http://sg.q64.co/wiki/image/setup/maps/Step1.png)
 
 2) Type the ingame command to set up the map.
 ```
@@ -27,12 +27,12 @@ Our example command:
 ```
 /sg create custom MoonlightLake
 ```
-![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/setup/maps/Step2.png)
+![](http://sg.q64.co/wiki/image/setup/maps/Step2.png)
 
 3) If the world was imported successfully, you should get teleported to it, and a blaze rod put into your inventory.
 
 Left click each block you want a player to spawn on, any number of spawns should work, but you will want just as many or more spawns as your highest arena max player count (see arena setup).
-![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/setup/maps/Step3.png)
+![](http://sg.q64.co/wiki/image/setup/maps/Step3.png)
 
 4) Issue the
 ```
@@ -41,17 +41,15 @@ Left click each block you want a player to spawn on, any number of spawns should
 command to let SG know we're done setting the spawns.
 
 5) After you stop the server, you will see your arena config has been created in the maps folder.  You can edit any map info from here now.
-![](https://raw.github.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/setup/maps/Step4.png)
+![](http://sg.q64.co/wiki/image/setup/maps/Step4.png)
 
 Tutorial Two- Downloading maps in-game
 
 1) Issue our create command.
 
 ```
-/sg create download <World name>
+/sg create download <MapName>
 ```
-2) A list of  valid maps can be found at https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-Download-Tutorial/
+2) A list of  valid maps can be found at https://github.com/ParadiseMC/ParadiseSGBuildsAndDocs/wiki/Map-Download-Tutorial/
 
 3) Issue /stop and reload the server. The arena config should have loaded in its folder.
-
-The tutorial for the other type of map creation (importing pre configured maps) will be added soon, when implemented.

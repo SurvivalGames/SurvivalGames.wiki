@@ -7,7 +7,7 @@ Line one: [SGSign]
 Line two: Arena number (only the number)
 
 Example:
-![](https://raw.githubusercontent.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/setup/signs/step1.png)
+![](http://sg.q64.co/wiki/image/setup/signs/step1.png)
 
 Turns into a clickable sign with arena info:
-![](https://raw.githubusercontent.com/SurvivalGamesDevTeam/TheSurvivalGames/gh-pages/wiki/image/setup/signs/step2.png)
+![](http://sg.q64.co/wiki/image/setup/signs/step2.png)

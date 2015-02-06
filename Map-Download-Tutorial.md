@@ -2,7 +2,7 @@ So a really awesome feature of the plugin is the ability to download pre configu
 ```
 /sg create download [MapName]
 ```
-All valid map names can be found [here](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-List).
+All valid map names can be found [here](https://github.com/ParadiseMC/ParadiseSGBuildsAndDocs/wiki/Map-List).
 
 It is very important that you use a **valid** map name.  These names are case sensitive and must be typed exactly as they appear or the download will not work.
 

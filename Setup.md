@@ -121,8 +121,8 @@ This is the list of blocks that can be broken in a SG map.  The block will rollb
 That's the end of the config file (you made it)!
 
 You can now [links coming]:
- - [Set up arenas](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Arena-Creation)
- - [Set up maps](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Map-Creation)
+ - [Set up arenas](https://github.com/ParadiseMC/ParadiseSGBuildsAndDocs/wiki/Arena-Creation)
+ - [Set up maps](https://github.com/ParadiseMC/ParadiseSGBuildsAndDocs/wiki/Map-Creation)
  - Configure kits
- - [Configure Chests](https://github.com/SurvivalGamesDevTeam/TheSurvivalGames/wiki/Chest-Config)
+ - [Configure Chests](https://github.com/ParadiseMC/ParadiseSGBuildsAndDocs/wiki/Chest-Config)
  - Set up your lobby
